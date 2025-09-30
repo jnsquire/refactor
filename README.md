@@ -82,3 +82,51 @@ if __name__ == "__main__":
 ```
 
 For learning more, check our [documentation](https://refactor.readthedocs.io/en/latest/) out!
+
+## Installation and Development
+
+### Installation
+
+You can install refactor from PyPI:
+
+```bash
+pip install refactor
+```
+
+Or with `uv`:
+
+```bash
+uv add refactor
+```
+
+### Development
+
+This project uses [uv](https://github.com/astral-sh/uv) for dependency management and building.
+
+1. Install `uv` if you haven't already:
+   ```bash
+   pip install uv
+   ```
+
+2. Clone the repository:
+   ```bash
+   git clone https://github.com/isidentical/refactor.git
+   cd refactor
+   ```
+
+3. Install dependencies and set up the development environment:
+   ```bash
+   uv sync --dev
+   ```
+
+4. Run tests:
+   ```bash
+   uv run pytest
+   ```
+
+5. Build the package:
+   ```bash
+   uv build
+   ```
+
+The package will be built as both a source distribution and wheel in the `dist/` directory.
